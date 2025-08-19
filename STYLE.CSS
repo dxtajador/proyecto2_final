@@ -1,0 +1,109 @@
+ /* Reset básico */
+body, h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4; /* Color de fondo claro */
+    color: #333; /* Color de texto oscuro */
+}
+
+/* Encabezado */
+h1, h2, h3 {
+    color: #007bff; /* Color azul para títulos */
+}
+
+/* Estilos de la tarjeta de login */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos del encabezado de la tarjeta */
+.card-header {
+    background-color: #007bff; /* Color de fondo del encabezado */
+    color: white;
+    font-weight: bold;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: #007bff; /* Color de fondo del botón */
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3; /* Color de fondo del botón al pasar el mouse */
+}
+
+.btn-danger {
+    background-color: #dc3545; /* Color de fondo del botón de cerrar sesión */
+}
+
+.btn-danger:hover {
+    background-color: #c82333; /* Color al pasar el mouse */
+}
+
+/* Estilos del dashboard */
+.bg-dark {
+    background-color: #343a40 !important; /* Color de fondo oscuro */
+}
+
+.text-white {
+    color: white !important; /* Color de texto blanco */
+}
+
+/* Tarjetas del dashboard */
+.card.bg-secondary {
+    background-color: #6c757d; /* Color de fondo de las tarjetas */
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 1rem;
+}
+
+/* Estilos de la página de productos */
+.product-card {
+    transition: transform 0.2s; /* Animación suave al pasar el mouse */
+}
+
+.product-card:hover {
+    transform: scale(1.05); /* Aumentar tamaño al pasar el mouse */
+}
+
+/* Estilos del carrito */
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilos del contenedor principal */
+.container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Estilos para botones de volver */
+.btn-secondary {
+    background-color: #6c757d; /* Color de fondo del botón secundario */
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268; /* Color al pasar el mouse */
+}
+
+/* Media queries para responsividad */
+@media (max-width: 768px) {
+    .product-card {
+        margin-bottom: 20px;
+    }
+}
